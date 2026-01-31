@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build / dist
+dist/
+out/
+*.local
+
+# Plany / dokumentacja (lokalnie, nie na repo)
+*.md
+
+# Env i klucze (NIGDY nie committować API key)
+.env
+.env.local
+.env.*.local
+*.key
+*api*key*
+
+# Logi
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Electron
+.electron/
+
+# Optional: cache (jeśli będziemy cache’ować w repo)
+# .cache/
